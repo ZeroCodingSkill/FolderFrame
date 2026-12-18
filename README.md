@@ -20,6 +20,8 @@ FolderFrame removes the yellow flap from folder previews in Windows 11 File Expl
 
 ## Get started
 
+https://github.com/user-attachments/assets/b6700be7-c813-41e1-81b0-77d34fefad5b
+
 Already using FolderFrame? [Update without losing your covers](docs/Updates.md).
 
 1. Extract the ZIP to a folder you plan to keep on your PC.
